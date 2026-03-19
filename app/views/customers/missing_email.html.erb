@@ -1,0 +1,12 @@
+<main class="customers-page">
+	<h1>Customers Missing Email</h1>
+
+	<nav class="customers-nav">
+		<%= link_to "All Customers", root_path %>
+		<%= link_to "Alphabetized", customers_alphabetized_path %>
+	</nav>
+
+	<section class="customers-grid">
+		<%= render @customers %>
+	</section>
+</main>

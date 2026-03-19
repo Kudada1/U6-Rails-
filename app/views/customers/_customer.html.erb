@@ -1,0 +1,12 @@
+<article class="customer-card">
+  <% if customer.image.attached? %>
+    <%= image_tag customer.image, class: "customer-image", alt: "#{customer.full_name} image" %>
+  <% else %>
+    <%= image_tag "https://via.placeholder.com/400x250?text=No+Image", class: "customer-image", alt: "No image available" %>
+  <% end %>
+
+  <h2><%= customer.full_name %></h2>
+  <p><strong>Phone:</strong> <%= customer.phone_number.presence || "N/A" %></p>
+  <p><strong>Email:</strong> <%= customer.email_address.presence || "Missing" %></p>
+  <p><strong>Notes:</strong> <%= customer.notes.presence || "No notes" %></p>
+</article>
